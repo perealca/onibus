@@ -1,24 +1,24 @@
 #SingleInstance Force
 #Requires AutoHotkey v2.0
 
-^1::
+Tab::
 {
     Send("Nome") ; Troque Nome pelo seu nome
 }
 
-^2::
+Capslock::
 {
     Send("CPF") ; Troque CPF pelo seu CPF
 }
 
-^3::
+Shift::
 {
     Send("Local") ; Troque Local pelo seu local de embarque
 }
 
-^4::
+CTRL::
 {
     Send("Motivo") ; Troque Motivo pelo seu motivo
 }
 
-Esc::Reload
+Esc::ExitApp
