@@ -14,5 +14,5 @@ Segue nesse repositório ferramentas utilizadas para uma rápida reposta na list
 <details>
 <summary><strong>Como usar</strong></summary>
 <br>
-Para usar esse sistema, baixe o AutoHotkey <strong>(LINK NA IMAGEM ACIMA)</strong>, crie um arquivo por ele e cole o código nele, quando for usar, aperte 2 vezes no arquivo, lembre-se também de apertar <strong>CTRL + 1,2,3 (número do respectivo comando...)</strong> para ativar os comandos.
+Para usar esse sistema, baixe o AutoHotkey <strong>(LINK NA IMAGEM ACIMA)</strong>, crie um arquivo por ele e cole o código nele, quando for usar, aperte 2 vezes no arquivo, lembre-se também de apertar <strong>ESC</strong> para encerrar os comandos, quando terminar.
 </details>
